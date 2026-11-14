@@ -1,0 +1,10 @@
+{
+  "source": "USGS Earthquake Catalog",
+  "query_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2025-01-01T00%3A00%3A00&endtime=2025-12-31T23%3A59%3A59.999&minmagnitude=4&eventtype=earthquake&orderby=time-asc",
+  "snapshot_saved_at_utc": "2026-11-14T04:44:30.856633+00:00",
+  "rows": 18302,
+  "valid_magnitudes": 18302,
+  "sha256_of_included_csv": "ba5bb8df8209d0af2b85ab9593bec7f0b27eb3cd834cf882356e19121127e8b7",
+  "scope": "Worldwide earthquake events, calendar year 2025 UTC, magnitude >= 4.0",
+  "retrieval_note": "Saved from the CSV text returned by the source URL."
+}
