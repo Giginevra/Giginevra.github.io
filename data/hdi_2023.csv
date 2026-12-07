@@ -1,0 +1,193 @@
+Entity,Code,Year,Human Development Index,World region according to OWID
+Afghanistan,AFG,2023,0.496,Asia
+Albania,ALB,2023,0.81,Europe
+Algeria,DZA,2023,0.763,Africa
+Andorra,AND,2023,0.913,Europe
+Angola,AGO,2023,0.616,Africa
+Antigua and Barbuda,ATG,2023,0.851,North America
+Argentina,ARG,2023,0.865,South America
+Armenia,ARM,2023,0.811,Asia
+Australia,AUS,2023,0.958,Oceania
+Austria,AUT,2023,0.93,Europe
+Azerbaijan,AZE,2023,0.789,Asia
+Bahamas,BHS,2023,0.82,North America
+Bahrain,BHR,2023,0.899,Asia
+Bangladesh,BGD,2023,0.685,Asia
+Barbados,BRB,2023,0.811,North America
+Belarus,BLR,2023,0.824,Europe
+Belgium,BEL,2023,0.951,Europe
+Belize,BLZ,2023,0.721,North America
+Benin,BEN,2023,0.515,Africa
+Bhutan,BTN,2023,0.698,Asia
+Bolivia,BOL,2023,0.733,South America
+Bosnia and Herzegovina,BIH,2023,0.804,Europe
+Botswana,BWA,2023,0.731,Africa
+Brazil,BRA,2023,0.786,South America
+Brunei,BRN,2023,0.837,Asia
+Bulgaria,BGR,2023,0.845,Europe
+Burkina Faso,BFA,2023,0.459,Africa
+Burundi,BDI,2023,0.439,Africa
+Cambodia,KHM,2023,0.606,Asia
+Cameroon,CMR,2023,0.588,Africa
+Canada,CAN,2023,0.939,North America
+Cape Verde,CPV,2023,0.668,Africa
+Central African Republic,CAF,2023,0.414,Africa
+Chad,TCD,2023,0.416,Africa
+Chile,CHL,2023,0.878,South America
+China,CHN,2023,0.797,Asia
+Colombia,COL,2023,0.788,South America
+Comoros,COM,2023,0.603,Africa
+Congo,COG,2023,0.649,Africa
+Costa Rica,CRI,2023,0.833,North America
+Cote d'Ivoire,CIV,2023,0.582,Africa
+Croatia,HRV,2023,0.889,Europe
+Cuba,CUB,2023,0.762,North America
+Cyprus,CYP,2023,0.913,Europe
+Czechia,CZE,2023,0.915,Europe
+Democratic Republic of Congo,COD,2023,0.522,Africa
+Denmark,DNK,2023,0.962,Europe
+Djibouti,DJI,2023,0.513,Africa
+Dominica,DMA,2023,0.761,North America
+Dominican Republic,DOM,2023,0.776,North America
+East Timor,TLS,2023,0.634,Asia
+Ecuador,ECU,2023,0.777,South America
+Egypt,EGY,2023,0.754,Africa
+El Salvador,SLV,2023,0.678,North America
+Equatorial Guinea,GNQ,2023,0.674,Africa
+Eritrea,ERI,2023,0.503,Africa
+Estonia,EST,2023,0.905,Europe
+Eswatini,SWZ,2023,0.695,Africa
+Ethiopia,ETH,2023,0.497,Africa
+Fiji,FJI,2023,0.731,Oceania
+Finland,FIN,2023,0.948,Europe
+France,FRA,2023,0.92,Europe
+Gabon,GAB,2023,0.733,Africa
+Gambia,GMB,2023,0.524,Africa
+Georgia,GEO,2023,0.844,Asia
+Germany,DEU,2023,0.959,Europe
+Ghana,GHA,2023,0.628,Africa
+Greece,GRC,2023,0.908,Europe
+Grenada,GRD,2023,0.791,North America
+Guatemala,GTM,2023,0.662,North America
+Guinea,GIN,2023,0.5,Africa
+Guinea-Bissau,GNB,2023,0.514,Africa
+Guyana,GUY,2023,0.776,South America
+Haiti,HTI,2023,0.554,North America
+Honduras,HND,2023,0.645,North America
+Hungary,HUN,2023,0.87,Europe
+Iceland,ISL,2023,0.972,Europe
+India,IND,2023,0.685,Asia
+Indonesia,IDN,2023,0.728,Asia
+Iran,IRN,2023,0.799,Asia
+Iraq,IRQ,2023,0.695,Asia
+Ireland,IRL,2023,0.949,Europe
+Israel,ISR,2023,0.919,Asia
+Italy,ITA,2023,0.915,Europe
+Jamaica,JAM,2023,0.72,North America
+Japan,JPN,2023,0.925,Asia
+Jordan,JOR,2023,0.754,Asia
+Kazakhstan,KAZ,2023,0.837,Asia
+Kenya,KEN,2023,0.628,Africa
+Kiribati,KIR,2023,0.644,Oceania
+Kuwait,KWT,2023,0.852,Asia
+Kyrgyzstan,KGZ,2023,0.72,Asia
+Laos,LAO,2023,0.617,Asia
+Latvia,LVA,2023,0.889,Europe
+Lebanon,LBN,2023,0.752,Asia
+Lesotho,LSO,2023,0.55,Africa
+Liberia,LBR,2023,0.51,Africa
+Libya,LBY,2023,0.721,Africa
+Liechtenstein,LIE,2023,0.938,Europe
+Lithuania,LTU,2023,0.895,Europe
+Luxembourg,LUX,2023,0.922,Europe
+Madagascar,MDG,2023,0.487,Africa
+Malawi,MWI,2023,0.517,Africa
+Malaysia,MYS,2023,0.819,Asia
+Maldives,MDV,2023,0.766,Asia
+Mali,MLI,2023,0.419,Africa
+Malta,MLT,2023,0.924,Europe
+Marshall Islands,MHL,2023,0.733,Oceania
+Mauritania,MRT,2023,0.563,Africa
+Mauritius,MUS,2023,0.806,Africa
+Mexico,MEX,2023,0.789,North America
+Micronesia (country),FSM,2023,0.615,Oceania
+Moldova,MDA,2023,0.785,Europe
+Mongolia,MNG,2023,0.747,Asia
+Montenegro,MNE,2023,0.862,Europe
+Morocco,MAR,2023,0.71,Africa
+Mozambique,MOZ,2023,0.493,Africa
+Myanmar,MMR,2023,0.609,Asia
+Namibia,NAM,2023,0.665,Africa
+Nauru,NRU,2023,0.703,Oceania
+Nepal,NPL,2023,0.622,Asia
+Netherlands,NLD,2023,0.955,Europe
+New Zealand,NZL,2023,0.938,Oceania
+Nicaragua,NIC,2023,0.706,North America
+Niger,NER,2023,0.419,Africa
+Nigeria,NGA,2023,0.56,Africa
+North Macedonia,MKD,2023,0.815,Europe
+Norway,NOR,2023,0.97,Europe
+Oman,OMN,2023,0.858,Asia
+Pakistan,PAK,2023,0.544,Asia
+Palau,PLW,2023,0.786,Oceania
+Palestine,PSE,2023,0.674,Asia
+Panama,PAN,2023,0.839,North America
+Papua New Guinea,PNG,2023,0.576,Oceania
+Paraguay,PRY,2023,0.756,South America
+Peru,PER,2023,0.794,South America
+Philippines,PHL,2023,0.72,Asia
+Poland,POL,2023,0.906,Europe
+Portugal,PRT,2023,0.89,Europe
+Qatar,QAT,2023,0.886,Asia
+Romania,ROU,2023,0.845,Europe
+Russia,RUS,2023,0.832,Europe
+Rwanda,RWA,2023,0.578,Africa
+Saint Kitts and Nevis,KNA,2023,0.84,North America
+Saint Lucia,LCA,2023,0.748,North America
+Saint Vincent and the Grenadines,VCT,2023,0.798,North America
+Samoa,WSM,2023,0.708,Oceania
+San Marino,SMR,2023,0.915,Europe
+Sao Tome and Principe,STP,2023,0.637,Africa
+Saudi Arabia,SAU,2023,0.9,Asia
+Senegal,SEN,2023,0.53,Africa
+Serbia,SRB,2023,0.833,Europe
+Seychelles,SYC,2023,0.848,Africa
+Sierra Leone,SLE,2023,0.467,Africa
+Singapore,SGP,2023,0.946,Asia
+Slovakia,SVK,2023,0.88,Europe
+Slovenia,SVN,2023,0.931,Europe
+Solomon Islands,SLB,2023,0.584,Oceania
+Somalia,SOM,2023,0.404,Africa
+South Africa,ZAF,2023,0.741,Africa
+South Korea,KOR,2023,0.937,Asia
+South Sudan,SSD,2023,0.388,Africa
+Spain,ESP,2023,0.918,Europe
+Sri Lanka,LKA,2023,0.776,Asia
+Sudan,SDN,2023,0.511,Africa
+Suriname,SUR,2023,0.722,South America
+Sweden,SWE,2023,0.959,Europe
+Switzerland,CHE,2023,0.97,Europe
+Syria,SYR,2023,0.564,Asia
+Tajikistan,TJK,2023,0.691,Asia
+Tanzania,TZA,2023,0.555,Africa
+Thailand,THA,2023,0.798,Asia
+Togo,TGO,2023,0.571,Africa
+Tonga,TON,2023,0.769,Oceania
+Trinidad and Tobago,TTO,2023,0.807,North America
+Tunisia,TUN,2023,0.746,Africa
+Turkey,TUR,2023,0.853,Asia
+Turkmenistan,TKM,2023,0.764,Asia
+Tuvalu,TUV,2023,0.689,Oceania
+Uganda,UGA,2023,0.582,Africa
+Ukraine,UKR,2023,0.779,Europe
+United Arab Emirates,ARE,2023,0.94,Asia
+United Kingdom,GBR,2023,0.946,Europe
+United States,USA,2023,0.938,North America
+Uruguay,URY,2023,0.862,South America
+Uzbekistan,UZB,2023,0.74,Asia
+Vanuatu,VUT,2023,0.621,Oceania
+Venezuela,VEN,2023,0.709,South America
+Vietnam,VNM,2023,0.766,Asia
+Yemen,YEM,2023,0.47,Asia
+Zambia,ZMB,2023,0.595,Africa
+Zimbabwe,ZWE,2023,0.598,Africa
